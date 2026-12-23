@@ -1,11 +1,11 @@
 {
   "appId": "UnitreeWA",
-  "version": "1.0.0",
-  "size": 82851101,
-  "sha256": "a04ef46d71b76d298bfae01f2285046a394dd949e207e28826ebdcb5b92c366a",
-  "downloadUrl": "https://github.com/lehoangrobotics2025/UnitreeGreeingWAUpdate/releases/download/v1.0.0/UnitreeWA.zip",
+  "version": "1.0.22",
+  "size": 86037242,
+  "sha256": "8c87417db0874e03356ca74ff8bc18d8e5b79e1278aa7f38752475cbd30dbae2",
+  "downloadUrl": "https://github.com/lehoangrobotics2025/UnitreeGreeingWAUpdate/releases/download/v1.0.22/UnitreeWA.zip",
   "releasePageUrl": "https://github.com/lehoangrobotics2025/UnitreeGreeingWAUpdate/releases/latest",
   "assetName": "UnitreeWA.zip",
   "installerType": "zip",
-  "signature": "FmBWOzV5agydZyAx7KLPV78dp0PwleKbnsGPObZ7xt/OXjrEip4cSugnXSNrL4WsWn2QcINuXERkeaYXX+1Ee6/zpCQ0LkBxgjfGp9WxCY4LWjyJqdBLh4B6nbifZVG/l8zn7eV2ZODU2mnHaTwTs6lwLvQTjCuY6KHsnkMODu1eTplq+rAHV1Gg6c+1bao4tbkblBuq/1u3eM3EvamTJk5Q6+9Rcf7qZnf4GbOFLBBWb9IH6R6gh/qasz3xoP7oM4yfLfq/l27FfWzUfgpChzsOv25ON/5gskAANGD7BLbLKea4OEnBtWadP1AMNH37QesFHlL+eomiYOqizNtuzvdVyXt+VK1Kf7QZGa5E6LH8o2Sg0lqE6GBBzw7qxwUGhx17VDg3rjZfXGPUxSOsMTZe7J6udOEPdSCHsXkF6V9BTR//XnSLe0ON42L3FOHHBdzEIMPz26pnuKGKTFcUtdaWZcDZk/DLbp7A8lq+KryaAkzpWg3RZQDkiqjf8tuj"
+  "signature": "AdDUrvIOGOKDqbooMbVNP5aS+9S5ViiQEk6nYKnPr+y8I8nWaiJeySa1BmAR++xGtHX0VUesCevmuPV6qUaxsD3wQ/hzpIOzcxpus3oSmlWEC/Lei6krvlbJcYR7yZUpsCeLdbBfiwOGfBWjCEHxVBkIdSFZpRsA5w+bDDHx2YkyPzNhHqU7kMY5BKdVIbIboN4SN4iyzoP6NehJzSI8SX5mVyOASHN9vzi2ooZike1TbyuCXWk9vtOURWsFXtiq/7EefL2CRUfoZ9RPLrcL5+nmZPPpwX+Ltoqz1sz8nL2mLU64PSAc7Z1qmHVUcCGA4oOM9i1MsXSYmIDSZk9+evrlI9u7aghBNjZw30eNiSMaViuIZv9UHQXaXtiNERCIK9/U7oAQbGD/nBmJNHOZGhWUm9qVNNpNhR3iSBSaAqMJRFkaMc8FdJawoe79L51W6EQSvVeDrcblqi/srVegzE5H6Eo+QbnvwQqd8pwPg3LZDDwgUX/VLmy37rINIgNC"
 }
